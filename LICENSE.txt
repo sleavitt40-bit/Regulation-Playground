@@ -1,0 +1,34 @@
+PLAYGROUND LABS
+LICENSE AND USAGE TERMS
+
+Copyright © 2026 Playground Labs.
+All rights reserved.
+
+PERMITTED USE
+
+Permission is granted to access and use this application free of charge for personal, educational, recreational and professional activities.
+
+Users may share links to the publicly available application.
+
+RESTRICTIONS
+
+Except as permitted by applicable law or GitHub's Terms of Service, prior written permission from the copyright holder is required to:
+
+- Reproduce or redistribute protected original content or source code.
+- Publish modified versions of the application.
+- Rebrand the application or present protected original work as one's own.
+- Sell, sublicense or commercially distribute the application or its protected original materials.
+
+THIRD-PARTY MATERIALS
+
+These terms apply only to material for which Playground Labs holds the necessary rights. Third-party materials remain subject to their respective copyrights and licenses.
+
+DISCLAIMER
+
+This application is provided as is, without warranties, to the extent permitted by applicable law.
+
+It is intended for educational, recreational and supportive purposes and is not a substitute for professional medical or mental health care.
+
+COPYRIGHT AND PERMISSIONS
+
+All rights not expressly granted are reserved by their respective copyright holders.
